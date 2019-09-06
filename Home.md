@@ -44,7 +44,7 @@ Just as with declaration, multiple assignments can also be done at once
 $first, $second, $third = 15;
 15 => $first, $second, $third;
 ```
-Multiple declare-and-assign. The following lines do exactly the same thing; They declare 3
+Multiple declare-and-assign can also be done. The following lines do exactly the same thing; They declare 3
 variables $first, $second and $third as integers and assign the value 5 them.
 ```
 int $first, $second, $third = 5;
