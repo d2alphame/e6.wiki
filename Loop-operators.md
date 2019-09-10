@@ -1,0 +1,2 @@
+# Loop Operators
+The loop operators are `next` which goes to the next iteration of a loop, `break` which gets out of a loop, and `redo` which goes back to the start of the loop without checking the condition again.
