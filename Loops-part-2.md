@@ -91,7 +91,8 @@ until(COND) {
     ...
 }
 skip {
-    --- Runs when getting out of the loop because of a 'break' statement in the main loop
+    --- Runs when getting out of the loop because of a 'break' statement
+    --- in the main loop
 }
 last {
     --- For 'until' this is executed when condition finally becomes true
