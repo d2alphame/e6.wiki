@@ -37,3 +37,7 @@ The sub can then be called in the follow ways:
 factorial(8)        --- Call the subroutine passing the value 8 as parameter
 8 :factorial        --- Same thing, but in post-fix form
 ```
+If the sub takes 2 parameters the infix form can be used:
+```
+12 :max 8        --- Call the sub 'max' with 12 as the first parameter and 8 as the second
+```
