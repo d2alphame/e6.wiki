@@ -1,0 +1,39 @@
+# Subroutines
+A subroutine (shortened sub) is defined with the keyword `sub`:
+```
+sub fibonacci() {
+    --- Define the body of the sub here
+}
+```
+A sub may take parameters
+```
+sub fibonacci($x as int) {
+    --- Do some stuff
+}
+```
+There are 3 ways to call a sub; The first is the standard way (or the prefix form)
+```
+fibonacci(7);
+```
+The second is the postfix form:
+```
+7 :fibonacci
+```
+The third is the infix form:
+```
+$x :mysub 5
+```
+Here's a subroutine that defines the factorial function:
+```
+sub factorial(int $n) {
+    return 1 if($n in [0,1]);
+    $fac as int = 1;
+    $fac *= --$n while($n);
+    $fac;
+}
+```
+The sub can then be called in the follow ways:
+```
+factorial(8)        --- Call the subroutine passing the value 8 as parameter
+8 :factorial        --- Same thing, but in post-fix form
+```
