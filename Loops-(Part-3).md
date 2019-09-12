@@ -14,4 +14,14 @@ do {
 } loop;
 ```
 In all of the above cases, the block is executed at least once.
-This version of looping blocks does not use `last` and `skip`. 
+This version of looping blocks does not use `last` and `skip`.
+
+## The simple block
+The simple block is just a block of code delimited by braces.
+```
+{
+    ...
+    ...
+    ...
+}
+```
