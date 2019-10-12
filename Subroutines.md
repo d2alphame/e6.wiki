@@ -17,7 +17,7 @@ fibonacci(7);
 ```
 The second is the postfix form:
 ```
-7 :fibonacci
+7 -> fibonacci
 ```
 The third is the infix form:
 ```
@@ -35,7 +35,7 @@ sub factorial(int $n) {
 The sub can then be called in the follow ways:
 ```
 factorial(8)        --- Call the subroutine passing the value 8 as parameter
-8 :factorial        --- Same thing, but in post-fix form
+8 -> factorial        --- Same thing, but in post-fix form
 ```
 If the sub takes 2 parameters the infix form can be used:
 ```
