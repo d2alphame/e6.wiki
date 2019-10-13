@@ -45,7 +45,7 @@ $first, $second, $third = 15;
 15 => $first, $second, $third;
 ```
 And so can multiple declare-and-assign. The following lines do exactly the same thing; They declare 3
-variables $first, $second and $third as integers and assign the value 5 them.
+variables `$first`, `$second` and `$third` as integers and assign the value 5 them.
 ```
 int $first, $second, $third = 5;
 5 => int $first, $second, $third;
