@@ -20,3 +20,13 @@ The infix form does not support named parameters
     "Jon Snow" my_sub: 40    --- Correct. Infix form.
 ```
 Note that to use the infix notation, the called subroutine must take exactly 2 parameters.
+
+## Chaining Subroutine Calls
+Calls to subroutines can be chained, much like unix pipelines, using `%`.
+```
+    % subroutine_a, subroutine_b, subroutine_c
+```
+Here, subroutine_a is called and its output is passed as input to subroutine_b whose output is then passed as input to subroutine_c. The first subroutine (subroutine_a) can take a parameter. So this can be done:
+```
+   % $param -> subroutine_a, subroutine_b, subroutine_c => $result
+```
