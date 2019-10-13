@@ -34,10 +34,18 @@ sub factorial(int $n) {
 ```
 The sub can then be called in the follow ways:
 ```
-factorial(8)        --- Call the subroutine passing the value 8 as parameter
-8 -> factorial        --- Same thing, but in post-fix form
+    factorial(8)        --- Call the subroutine passing the value 8 as parameter
+    8 -> factorial        --- Same thing, but in post-fix form
 ```
 If the sub takes 2 parameters the infix form can be used:
 ```
-12 max: 8        --- Call the sub 'max' with 12 as the first parameter and 8 as the second
+    12 max: 8        --- Call the sub 'max' with 12 as the first parameter and 8 as the second
+```
+Calls to subroutines can be chained, much like unix pipelines, using `%`.
+```
+    % subroutine_a, subroutine_b, subroutine_c
+```
+Here, subroutine_a is called and its output is passed as input to subroutine_b whose output is then passed as input to subroutine_c. The first subroutine (subroutine_a) can take a parameter. So this can be done:
+```
+   % $param -> subroutine_a, subroutine_b, subroutine_c => $result
 ```
