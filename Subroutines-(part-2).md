@@ -17,4 +17,6 @@ Or in postfix form
 The infix form does not support named parameters
 ```
     $name := "Jon Snow" my_sub: $age := 40    --- Named parameters cannot be used with infix form
+    "Jon Snow" my_sub: 40    --- Correct. Infix form.
 ```
+Note that to use the infix notation, the called subroutine must take exactly 2 parameters.
