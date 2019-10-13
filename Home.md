@@ -38,13 +38,13 @@ Multiple variables can also be declared at once.
 $a, $b, $c as string;        --- Declare $a, $b and $c as strings
 bool $d, $e, $f;             --- Declare $d, $e and $f as booleans
 ```
-Just as with declaration, multiple assignments can also be done at once
+Just as with declaration, multiple assignments can be done:
 ```
 --- The following 2 lines are exactly the same thing
 $first, $second, $third = 15;
 15 => $first, $second, $third;
 ```
-Multiple declare-and-assign can also be done. The following lines do exactly the same thing; They declare 3
+And so can multiple declare-and-assign. The following lines do exactly the same thing; They declare 3
 variables $first, $second and $third as integers and assign the value 5 them.
 ```
 int $first, $second, $third = 5;
