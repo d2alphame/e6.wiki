@@ -21,7 +21,7 @@ The second is the postfix form:
 ```
 The third is the infix form:
 ```
-$x :mysub 5
+$x mysub: 5
 ```
 Here's a subroutine that defines the factorial function:
 ```
@@ -39,5 +39,5 @@ factorial(8)        --- Call the subroutine passing the value 8 as parameter
 ```
 If the sub takes 2 parameters the infix form can be used:
 ```
-12 :max 8        --- Call the sub 'max' with 12 as the first parameter and 8 as the second
+12 max: 8        --- Call the sub 'max' with 12 as the first parameter and 8 as the second
 ```
