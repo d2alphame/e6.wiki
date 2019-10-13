@@ -16,5 +16,5 @@ Or in postfix form
 ```
 The infix form does not support named parameters
 ```
-    $name := "Jon Snow" :my_sub $age := 40    --- Named parameters cannot be used with infix form
+    $name := "Jon Snow" my_sub: $age := 40    --- Named parameters cannot be used with infix form
 ```
