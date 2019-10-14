@@ -14,7 +14,7 @@ The second is:
 ```
 $x as int;
 ```
-There are also 2 ways to do assignments too. The first uses the assignment operator:
+There are also 2 ways to do assignments. The first uses the assignment operator:
 ```
 $x = 25;
 ```
