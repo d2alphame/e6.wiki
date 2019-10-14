@@ -23,7 +23,7 @@ The second uses the move operator:
 24 => $x;
 ```
 Note that the statements end with a semi-colon.
-Declaration and assignment can also be done together:
+Declaration and assignment can be done together:
 ```
 --- These 4 statements really do exactly the same thing. 
 --- Declare an integer $y and assign the value 5 to it.
@@ -33,7 +33,7 @@ $y as int = 5;
 5 => int $y;
 5 => $y as int;
 ```
-Multiple variables can also be declared at once.
+Multiple variables can be declared at once.
 ```
 $a, $b, $c as string;        --- Declare $a, $b and $c as strings
 bool $d, $e, $f;             --- Declare $d, $e and $f as booleans
