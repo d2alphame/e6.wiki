@@ -11,3 +11,13 @@ The arithmetic operators are
 **   --- Exponentiation
 ~    --- Exchange the values of 2 variables
 ```
+
+# Bitwise Operators
+```
+&    --- and
+|    --- or
+!    --- not
+^    --- xor
+>>   --- shift right
+<<   --- shift left
+```
