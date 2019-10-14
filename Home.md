@@ -1,5 +1,5 @@
 # e6
-e6 is a modular programming language that borrows heavily from perl (and a number of other languages too). It, like perl, uses sigils but it has only one sigil - the dollar sign ($).
+e6 is a modular programming language that borrows heavily from perl (and a number of other language) and uses sigils.
 
 ## The Basics
 The way to write a comment is using 3 dashes (---) followed by a space. The comments run on to the end of the line.
