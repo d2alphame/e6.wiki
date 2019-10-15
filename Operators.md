@@ -9,6 +9,8 @@
 %%   --- Divides 2 numbers and returns the double-precision remainder
 **   --- Exponentiation
 ~    --- Exchange the values of 2 variables
+++   --- Increments its operand
+--   --- Decrements its operand
 ```
 
 # Bitwise Operators
@@ -35,4 +37,10 @@ The boolean operators short-circuit. This means `||` returns `true` if the left-
 ```
     $x > 5 && say "$x is greater than 5";
     $age > 18 || say "Sorry bub, you're too young";
+```
+# Miscellaneous Operators
+```
+?:    --- The ternary operator. Behaves like if-then-else
+=     --- Assignment operator. For assigning values to variables
+=>    --- Move operator. Also for assigning values to variables
 ```
