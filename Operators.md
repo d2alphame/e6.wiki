@@ -30,3 +30,9 @@ Note that the bitwise operators only work on integers.
 ||   --- or
 ```
 The boolean operators short-circuit. This means `||` returns `true` if the left-hand side is true and doesn't bother evaluating the right-hand side. The right-hand side is only evaluated when the left is false. Also, `&&` returns `false` if the left side is `false` and doesn't evaluate the the right. The expression on the right is only evaluated when the left-hand side is true.
+
+`&&` can be used as an alias for `if` and `||` as an alias for `unless` (or `if not`). So its perfectly okay to do the following.
+```
+    $x > 5 && say "$x is greater than 5";
+    $age > 18 || say "Sorry bub, you're too young";
+```
