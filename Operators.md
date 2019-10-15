@@ -29,4 +29,4 @@ Note that the bitwise operators only work on integers.
 &&   --- and
 ||   --- or
 ```
-The boolean operators short-circuit. This means `||` returns `true` if the left-hand side is true and doesn't bother evaluating the right-hand side. Also, `&&` returns `false` if the left side is `false` 
+The boolean operators short-circuit. This means `||` returns `true` if the left-hand side is true and doesn't bother evaluating the right-hand side. The right-hand side is only evaluated when the left is false. Also, `&&` returns `false` if the left side is `false` and doesn't evaluate the the right. The expression on the right is only evaluated when the left-hand side is true.
