@@ -44,3 +44,9 @@ The boolean operators short-circuit. This means `||` returns `true` if the left-
 =     --- Assignment operator. For assigning values to variables
 =>    --- Move operator. Also for assigning values to variables
 ```
+### Note on binary and ternary operators
+It should be noted that the spaces surrounding binary and ternary operators are required;
+```
+    $answer_to_question_of_life = 42-$my_age;    --- Wrong. Missing spaces
+    $answer_to_question_of_life = 42 - $my_age;  --- Correct
+```
