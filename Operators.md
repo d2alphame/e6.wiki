@@ -1,5 +1,4 @@
 # Arithmetic operators
-The arithmetic operators are 
 ```
 +    --- Adds 2 numbers
 -    --- Subtract one number from another
@@ -20,4 +19,14 @@ The arithmetic operators are
 ^    --- xor
 >>   --- shift right
 <<   --- shift left
+%>   --- rotate right
+<%   --- rotate left
 ```
+Note that the bitwise operators only work on integers.
+
+# Boolean Operators
+```
+&&   --- and
+||   --- or
+```
+The boolean operators short-circuit. This means `||` returns `true` if the left-hand side is true and doesn't bother evaluating the right-hand side. Also, `&&` returns `false` if the left side is `false` 
