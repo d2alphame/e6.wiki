@@ -40,9 +40,12 @@ The boolean operators short-circuit. This means `||` returns `true` if the left-
 ```
 # Miscellaneous Operators
 ```
-?:    --- The ternary operator. Behaves like if-then-else
-=     --- Assignment operator. For assigning values to variables
-=>    --- Move operator. Also for assigning values to variables
+?:       --- The ternary operator. Behaves like if-then-else
+=        --- Assignment operator. For assigning values to variables
+=>       --- Move operator. Also for assigning values to variables
+in       --- Alias for multiple '||'
+has      --- Same as 'in'. Alias for multiple '||'
+excludes --- The opposite of 'in' and 'has'. Same as 'not in'
 ```
 ### Note on binary and ternary operators
 It should be noted that the spaces surrounding binary and ternary operators are required;
