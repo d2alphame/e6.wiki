@@ -50,6 +50,6 @@ variables `$first`, `$second` and `$third` as integers and assign the value 5 th
 int $first, $second, $third = 5;
 5 => int $first, $second, $third;
 $first, $second, $third as int = 5;
-5 => $first, $second $third as int;
+5 => $first, $second, $third as int;
 ```
 Again you can use whichever one tickles your fancy.
