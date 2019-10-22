@@ -16,4 +16,19 @@ $p as Point = #{ 11 => .x, 13 => .y; }
 say $p                --- Prints P(11, 13)
 ```
 
-2. False blocks: A false block defines what it means for the record type to be 'false'. It is analogous to how 0 (for numbers) and "" (empty string, for strings) evaluate to false in boolean context.
+
+2. False blocks: A false block defines what it means for the record type to be 'false'. It is analogous to how 0 (for numbers) and "" (empty string, for strings) evaluate to false in boolean context. We could add a 'false' block to our previous definition of the record 'Point':
+```
+record Point {
+    int $x = 0;
+    int $y = 0;
+
+    string {
+        "P($x, $y)";
+    }
+
+    false {
+        $x == 0 && $y == 0;        --- Consider this false if $x = 0 and $y = 0
+    }
+}
+```
