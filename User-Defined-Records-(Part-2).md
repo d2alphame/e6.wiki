@@ -31,4 +31,12 @@ record Point {
         $x == 0 && $y == 0;        --- Consider this false if $x = 0 and $y = 0
     }
 }
+
+Point $p = #{ .x = 0, .y = 0 }
+if($p) {
+    say '$p is true';
+}
+else {
+    say '$p is false';            --- This will be printed
+}
 ```
