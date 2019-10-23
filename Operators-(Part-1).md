@@ -38,6 +38,17 @@ The boolean operators short-circuit. This means `||` returns `true` if the left-
     $x > 5 && say "$x is greater than 5";
     $age > 18 || say "Sorry bub, you're too young";
 ```
+
+# Relational Operators
+```
+>        --- Greater than
+<        --- Less than
+==       --- Equals to
+!=       --- Not equals to
+<=       --- Less than or equals to
+>=       --- Greater than or equals to
+```
+
 # Miscellaneous Operators
 ```
 ?:       --- The ternary operator. Behaves like if-then-else
