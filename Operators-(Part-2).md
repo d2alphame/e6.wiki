@@ -22,19 +22,27 @@ int $a_number;
 ```
 
 
-## The 'in' Operator
-This is an alias for multiple `||`. Here is an example use
+## The 'in', 'has' and 'includes' Operators
+`in`, `has` and `includes` are aliases for multiple `||`. `has` and `includes` are exactly the same thing.
+Here are examples.
 ```
 int $i = 10;
 while($i) {
     next if($i in [3, 7]) else say $i;            --- Skip 3 and 7
-    $i++
+    $i--;
+}
+
+--- Another way of writing the above is
+int $i = 10;
+while($i) {
+    next if([3, 7] has $i) else say $i;            --- We could have used 'includes' instead of 'has'
+    $i--;
 }
 
 --- The above is exactly the same as saying
 int $i = 10;
 while($i) {
     next if($i == 3 || $i == 7) else say $i;
-    $i++
+    $i--;
 }
 ```
