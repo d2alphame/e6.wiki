@@ -27,22 +27,34 @@ int $a_number;
 Here are examples.
 ```
 int $i = 10;
-while($i) {
+for($i) {
     next if($i in [3, 7]) else say $i;            --- Skip 3 and 7
     $i--;
 }
 
 --- Another way of writing the above is
 int $i = 10;
-while($i) {
+for($i) {
     next if([3, 7] has $i) else say $i;            --- We could have used 'includes' instead of 'has'
-    $i--;
 }
 
 --- The above is exactly the same as saying
 int $i = 10;
-while($i) {
+for($i) {
     next if($i == 3 || $i == 7) else say $i;
-    $i--;
+}
+```
+
+## The 'excludes' keyword
+Here is an example use of the 'excludes' keyword
+```
+int $i = 10;
+for($i) {
+    next if([3, 7, 5] excludes $i) else say $i;            --- Will only print 3, 5 and 7
+}
+
+--- The above is exactly the same as saying
+for($i) {
+    next if($i != 3 && $i != 7 && $i != 5) else say $i;
 }
 ```
