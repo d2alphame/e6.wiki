@@ -25,7 +25,7 @@ The simple block is just a block of code delimited by braces.
     ...
 }
 ```
-So, one way to avoid the type of if block below
+So, one way to avoid the type of nested 'if' blocks below
 ```
 if($a) {
     ...
