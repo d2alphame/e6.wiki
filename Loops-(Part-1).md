@@ -47,13 +47,14 @@ Single-line loops and conditional can be used together. When this is done, the c
 ```
 --- Here's one way to find even numbers less than or equal to 20
 $x = 0;
-say("$x is an even number") unless($x % 2) and $x++ while($x <= 20);
-while($x <= 20) unless($x % 2) say("$x is an even number") and $x++;    --- Same as above.
+say("$x is an even number") then $x++ unless($x % 2) while($x <= 20);
+while($x <= 20) unless($x % 2) say("$x is an even number") then $x++;    --- Same as above.
 
 --- In block form, this is what is really happening
 while($x <= 20) {
     unless($x % 2) {
         say("$x is an even number");
+        $x++;
     }
 }
 ```
