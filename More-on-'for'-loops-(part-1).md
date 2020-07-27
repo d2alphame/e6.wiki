@@ -1,4 +1,3 @@
-# For-Loops
 `for` loops are for executing a block of code a given number of times. The standard way for writing a `for` loop is:
 ```
     for(int $i : 0 .. 10, 5) {
