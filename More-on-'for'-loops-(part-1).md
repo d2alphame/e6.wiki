@@ -38,4 +38,21 @@ example, we specify only the stop value.
         --- do this block 25 times
     }
 ```
-In the above example, start is assumed to be 1, and stop is also assumed to be 1, hence executing the for loop 25 times.
+In this case, start is assumed to be 1, and stop is also assumed to be 1, hence executing the `for` loop 25 times.
+
+## Stopping Condition
+When does the `for` loop stop? When the step is a positive number then the loop stops when the counter is greater than the stop value. So also when step is a negative number, the loop stops when counter is less than the stop value. For example
+```
+    for(int $i : 4 .. 22, 7) {
+        --- block will run until $i is greater than 22
+        --- we keep adding 7 to $i
+    }
+    --- Exit the for loop as soon as $i is greater than 22
+
+
+    for(int $j : 10 .. 3, -4) {
+        --- block will run until $j is less than 3
+        --- keep subtracting 4 from $i
+    }
+    --- Exit the loop as soon as $j is less than 4
+```
