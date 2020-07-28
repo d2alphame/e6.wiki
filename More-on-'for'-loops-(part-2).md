@@ -10,13 +10,13 @@ The step value (3 in this case) can be removed.
         --- step is 1 by default, here
     }
 ```
-The start value can also be removed. So the following is also legal
+The start value can also be removed. So the following, too, is legal
 ```
     for(int $i : 12) {
         --- Here the loop will start from 1 and go up to 12
     }
 ```
-The counter declaration can also be removed. So a `for` loop can be reduced to
+And finally the counter declaration can be removed. This means a `for` loop can be reduced to
 ```
     for(12) {
         --- This is also legal
