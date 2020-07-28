@@ -28,3 +28,27 @@ The current value of the counter can then be retrieved from the automatic variab
         print i;    --- Notice there's no '$' sigil here
     }
 ```
+There are 2 other automatic variables that are used as `for` loop counters. They are `j` and `k`. These variables are used when nesting. A 20 x 20 multiplication table can be generated like this:
+```
+    for(20) {
+        for(20) {
+            print i * j;
+        }
+        say "";
+    }
+```
+In the above example, `i` is the counter for the outer loop and `j` is the counter for the inner loop. One more `for` loop can be nested in there without declaring the counter. This would use `k` as the counter.
+```
+    for(20) {
+        --- This outer loop uses i as its counter
+
+        for(35) {
+            --- This inner loop uses j
+
+            for(5) {
+                --- This innermost loop will use k as its counter
+            }
+        }
+    }
+```
+Note that these automatic variables do not use sigils (i.e. the dollar ($) sign).
