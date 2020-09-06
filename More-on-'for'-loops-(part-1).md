@@ -54,5 +54,5 @@ When does the `for` loop stop? When the step is a positive number then the loop 
         --- block will run until $j is less than 3
         --- keep subtracting 4 from $i
     }
-    --- Exit the loop as soon as $j is less than 4
+    --- Exit the loop as soon as $j is less than 3
 ```
