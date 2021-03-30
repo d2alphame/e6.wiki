@@ -13,11 +13,11 @@ sub fibonacci($x as int) {
 ```
 There are 3 ways to call a sub; The first is the standard way (or the prefix form)
 ```
-fibonacci(7);
+&fibonacci(7);    --- Don't forget the ampersand. This must be added when calling the subroutine
 ```
 The second is the postfix form:
 ```
-7 -> fibonacci
+:(7)  &fibonacci;    --- Or a list of parameters in parentheses
 ```
 The third is the infix form:
 ```
