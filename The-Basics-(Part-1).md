@@ -23,3 +23,4 @@ for($my-var)
     end
 end
 ```
+It should be noticed that all statements end with a semi colon (;).
