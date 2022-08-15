@@ -13,3 +13,13 @@ for($an-array)
     end
 end
 ```
+Let's nest further
+```
+for($my-var)
+    if($x in [9, 7])
+        while($y < 19)
+            --- do something amazing here
+        end
+    end
+end
+```
