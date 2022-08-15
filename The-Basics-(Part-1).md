@@ -5,3 +5,11 @@ while($x < 5)
     --- Do stuff
 end
 ```
+Blocks can also be nested
+```
+for($an-array)
+    if($n)
+        say $n;
+    end
+end
+```
