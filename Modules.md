@@ -2,9 +2,10 @@
 
 To import modules
 ```
-import mymodule        --- Will import all public variables and subroutines in mymodule
+import 'mymodule';        --- Will import all public variables and subroutines in mymodule. Remember the quotes
 ```
 Only variables and subroutines that have been declared public in the imported modules will be visible from the current module and can be accessed using the '.' notation.
 ```
     &mymodule.calculate_age => int $myage;
 ```
+ 
