@@ -8,17 +8,27 @@ Only variables and subroutines that have been declared public in the imported mo
 ```
     &mymodule.calculate_age => int $myage;
 ```
-If you don't want to use the '.' notation, however, the import statement could be used this way:
+Being able to access public members in an imported module without using the dot notation is known as aliasing.
+In order to do that, use the following form of the import statement
 ```
 import 'Maths' as *;
 say $PI;        --- No need to say $Maths.PI i.e. no need to use the dot notation
 ```
-If there are specific variables to not use the dot notation on, the syntax is a bit different:
+If there are specific variables to alias, the syntax is a bit different and there are 2 forms:
 ```
 from 'Math' import {
-    $PI as $PIE;
-    &average as &mean;
+    $PI as float $PIE;
+    &average as sub &mean;
 }
+--- or
+import from 'Math {
+    $PI as float $PIE;
+    $average as sub &mean;
+} 
 --- Now both $PI and $average can both be accessed as $PIE and &mean respectively.
 --- All other functions in the math module would still require using the dot notation
+```
+To apply the above to just one variable or subroutine, the following can optionally be used
+```
+import $PI from 'Math' as $PIE;
 ```
