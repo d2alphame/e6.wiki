@@ -11,5 +11,14 @@ Only variables and subroutines that have been declared public in the imported mo
 If you don't want to use the '.' notation, however, the import statement could be used this way:
 ```
 import 'Maths' as *;
-say $PI;        --- No need to say $Maths.PI
+say $PI;        --- No need to say $Maths.PI i.e. no need to use the dot notation
+```
+If there are specific variables to not use the dot notation on, the syntax is a bit different:
+```
+from 'Math' import {
+    $PI as $PIE;
+    &average as &mean;
+}
+--- Now both $PI and $average can both be accessed as $PIE and &mean respectively.
+--- All other functions in the math module would still require using the dot notation
 ```
