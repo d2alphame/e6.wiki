@@ -8,4 +8,8 @@ Only variables and subroutines that have been declared public in the imported mo
 ```
     &mymodule.calculate_age => int $myage;
 ```
- 
+If you don't want to use the '.' notation, however, the import statement could be used this way:
+```
+import 'Maths' as *;
+say $PI;        --- No need to say $Maths.PI
+```
