@@ -31,7 +31,7 @@ import from 'Math' {
 To apply the above to just one variable or subroutine, the following can optionally be used
 ```
 --- Use any of the following 3 forms
-import $PI from 'Math' as $PIE;
-from 'Math' import $PI as $PIE;
-import $PI as $PIE from 'Math';
+import $PI from 'Math' as float $PIE;
+from 'Math' import $PI as float $PIE;
+import $PI as float $PIE from 'Math';
 ```
