@@ -21,14 +21,17 @@ from 'Math' import {
     &average as sub &mean;
 }
 --- or
-import from 'Math {
+import from 'Math' {
     $PI as float $PIE;
     $average as sub &mean;
 } 
---- Now both $PI and $average can both be accessed as $PIE and &mean respectively.
---- All other functions in the math module would still require using the dot notation
+--- Now $PI and $average can both be accessed as $PIE and &mean respectively.
+--- All other functions in the math module would still require using the dot notation to access them.
 ```
 To apply the above to just one variable or subroutine, the following can optionally be used
 ```
+--- Use any of the following 3 forms
 import $PI from 'Math' as $PIE;
+from 'Math' import $PI as $PIE;
+import $PI as $PIE from 'Math';
 ```
