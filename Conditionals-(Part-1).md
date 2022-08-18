@@ -7,16 +7,14 @@ A three part conditionals statement can be used in any of the following forms:
 --- COND is evaluated and if its true, 'IFTRUE' is executed, otherwise
 --- 'IFFALSE' is executed
 
-COND IFTRUE IFFALSE;        --- E.g. if($x < 18) say "Too young" else say "Old enough"
+if($x < 18) say "Too young" else say "Old enough";    --- COND IFTRUE IFFALSE
 ```
-The positions of the 3 parts, can be changed leading to 6 possible permutations. The other
-5 possibilities are:
+These are other forms that this can take
 ```
-COND IFFALSE IFTRUE        --- E.g. unless($x < 18) say "Old enough" else say "Too young"
-IFFALSE COND IFTRUE        --- E.g. say "Old enough" unless($x < 18) else say "Too young"
-IFTRUE COND IFFALSE        --- E.g. say "Too young" if($x < 18) else say "Old enough"
-IFTRUE IFFALSE COND        --- E.g. say "Too young" else say "Old enough" if($x < 18)
-IFFALSE IFTRUE COND        --- E.g. say "Old enough" else say "Too young" unless($x < 18)
+unless($x < 18) say "Old enough" else say "Too young"    --- 
+say "Old enough" unless($x < 18) else say "Too young"
+say "Too young" if($x < 18) else say "Old enough"
+
 ```
 Once again, feel free to knock yourself out.
 
