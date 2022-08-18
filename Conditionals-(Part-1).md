@@ -6,19 +6,16 @@ A three part conditionals statement can be used in any of the following forms:
 ```
 --- COND is evaluated and if its true, 'IFTRUE' is executed, otherwise
 --- 'IFFALSE' is executed
-
 if($x < 18) say "Too young" else say "Old enough";    --- COND IFTRUE IFFALSE
 ```
-These are other forms that this can take
+There are other forms that this can take
 ```
-unless($x < 18) say "Old enough" else say "Too young"    --- 
-say "Old enough" unless($x < 18) else say "Too young"
-say "Too young" if($x < 18) else say "Old enough"
-
+unless($x < 18) say "Old enough" else say "Too young";    --- COND IFFALSE IFTRUE 
+say "Old enough" unless($x < 18) else say "Too young";    --- IFFALSE COND IFTRUE
+say "Too young" if($x < 18) else say "Old enough";        --- IFTRUE COND IFFALSE
 ```
-Once again, feel free to knock yourself out.
 
-Note that the `else` parts of the conditions are optional. So the following are perfectly legal:
+Note that the `else` parts are optional. So the following are perfectly legal:
 ```
 --- The following are exactly the same thing
 if($x == 10) say "Got 10";
@@ -41,7 +38,7 @@ respectively.
 
 When you have to use an `if` block (because you'll one day have to), that is available too.
 ```
-if($a >= $b) {
+if($a >= $b)
     say "$a is greater than or equal to $b";
-}
+end
 ```
