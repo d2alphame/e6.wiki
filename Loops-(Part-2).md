@@ -73,7 +73,7 @@ end
 ```
 So a full loop with all the blocks looks like this:
 ```
-until(COND) {
+until(COND)
     ...
     ...
     first {
