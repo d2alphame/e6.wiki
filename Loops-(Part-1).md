@@ -3,39 +3,39 @@ There are different kinds of loops. `while` loops execute as long as a condition
 
 The `until` loop is exactly the same as `while not`.
 ```
-while(COND) {
+while(COND)
     --- do stuff here while COND is true
-}
+end
 ```
 ```
-until(COND) {
+until(COND)
     --- do stuff until COND becomes true
-}
+end
 ```
 The `until` can also be rewritten as
 ```
-while not(COND) {
+while not(COND)
     --- same as until
-}
+end
 ```
 ```
-loop {
+loop
     --- This is an infinite loop
-}
+end
 
-while(true) {
+while(true)
     --- This is also an infinite loop
-}
+end
 
-until(false) {
+until(false)
     ---- And so is this
-}
+end
 
 
-{
+do
     --- This can be considered a loop because
     --- 'break' and 'redo' can be used here, but is it?
-}
+end
 ```
 Loops, like the conditional statements, can be used in a single line and as statement modifiers:
 ```
@@ -51,12 +51,12 @@ say("$x is an even number") then $x++ unless($x % 2) while($x <= 20);
 while($x <= 20) unless($x % 2) say("$x is an even number") then $x++;    --- Same as above.
 
 --- In block form, this is what is really happening
-while($x <= 20) {
-    unless($x % 2) {
+while($x <= 20)
+    unless($x % 2)
         say("$x is an even number");
         $x++;
-    }
-}
+    end
+end
 ```
 To nest the loop inside the conditional, use the block form of the conditional.
 ```
