@@ -30,12 +30,6 @@ end
 until(false)
     ---- And so is this
 end
-
-
-do
-    --- This can be considered a loop because
-    --- 'break' and 'redo' can be used here, but is it?
-end
 ```
 Loops, like the conditional statements, can be used in a single line and as statement modifiers:
 ```
