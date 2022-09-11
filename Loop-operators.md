@@ -14,4 +14,5 @@ for($x = $my-array)
 end
 say $x;
 ```
+Note that e6 internally declares loop counters as integers.
 ### TODO: Find example for `redo`
