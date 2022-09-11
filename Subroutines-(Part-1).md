@@ -1,15 +1,15 @@
 # Subroutines
 A subroutine (shortened sub) is defined with the keyword `sub`:
 ```
-sub fibonacci() {
+sub fibonacci()
     --- Define the body of the sub here
-}
+end
 ```
 A sub may take parameters
 ```
-sub fibonacci($x as int) {
+sub fibonacci($x as int)
     --- Do some stuff
-}
+end
 ```
 There are 3 ways to call a sub; The first is the standard way (or the prefix form)
 ```
@@ -30,7 +30,7 @@ sub factorial(int $n) {
     $fac as int = 1;
     $fac *= --$n while($n);
     $fac;
-}
+end
 ```
 The sub can then be called in the follow ways:
 ```
