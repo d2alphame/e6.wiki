@@ -1,52 +1,52 @@
 # Loops (part 3)
 The `while`, the `until` and the `loop` loops all have `do` versions
 ```
-do {
+do
     --- do something
-} while(COND);
+loop while(COND);        --- Don't forget the semi-colon
 
-do {
+do
     --- do something
-} until(COND);
+loop until(COND);
 
-do {
+do
     --- do something
-} loop;
+loop;
 ```
 In all of the above cases, the block is executed at least once.
-This version of looping blocks does not use `last` and `skip`.
+This version of looping blocks does not use `last` and `broke`.
 
 ## The simple block
-The simple block is just a block of code delimited by braces.
+The simple block is just a block of code.
 ```
-{
+do
     ...
        --- 'break' and 'redo' both work in this block.
     ...
-}
+end
 ```
 So, one way to avoid the type of nested 'if' blocks below
 ```
-if($a) {
+if($a)
     ...
     ...
-    if($b) {
+    if($b)
         ...
         ...
-        if($c) {
+        if($c)
             ...
             ...
-            if($d) {
+            if($d)
                 ...
                 ...
-            }
-        }
-    }
-}
+            end
+        end
+    end
+end
 ```
 Is to use the simple block this way:
 ```
-{
+do
     unless($a) break;
     ...
     ...
@@ -59,5 +59,5 @@ Is to use the simple block this way:
     unless($d) break;
     ...
     ...
-}
+end
 ```
