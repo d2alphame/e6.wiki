@@ -26,7 +26,7 @@
 `    --- bit test
 ``   --- bit set
 `!   --- bit clear
-
+`?   --- bit complement
 ```
 Note that the bitwise operators only work on integers.
 
