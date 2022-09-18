@@ -11,22 +11,33 @@ flags $system [
 ]
 
 --- To set a flag
-set $system.OVERHEATING;
+set $system:OVERHEATING;
 
 --- To reset or clear a flag
-reset $system.HEADLESS_SYSTEM
+clear $system:HEADLESS_SYSTEM
 
 --- To complement a flag (i.e. set it if it's clear or clear it if it's set)
 toggle $system.RESULT_NEGATIVE
 
 --- To test a flag
-test($system.HEADLESS)
+test($system:HEADLESS)
     is set {
         --- Do this if the flag is set
     }
     is clear {
         --- Do this if the flag is clear
     }
+end
+
+--- Flags can also be used to check conditions in if, unless, while, and until loops
+if($system:OVERHEATING)
+   --- do something here if the system is overheating.
+else
+   --- do something else if the system is not overheating
+end
+
+until($system:OVERHEATING)
+    --- Do something until the system begins to overheat
 end
 ```
 
