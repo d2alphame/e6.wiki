@@ -10,6 +10,12 @@ flags $system [
     #HEADLESS_SYSTEM
 ]
 
+--- To set a flag
+set $system.OVERHEATING;
+
+--- To reset or clear a flag
+reset $system.HEADLESS_SYSTEM
+
 
 ```
 
