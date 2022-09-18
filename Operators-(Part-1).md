@@ -23,6 +23,10 @@
 <<   --- shift left
 %>   --- rotate right
 <%   --- rotate left
+`    --- bit test
+``   --- bit set
+`!   --- bit clear
+
 ```
 Note that the bitwise operators only work on integers.
 
