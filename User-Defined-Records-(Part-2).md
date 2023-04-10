@@ -12,7 +12,7 @@ record %Point
     }
 end
 
-$p as Point = { 11 => .x, 13 => .y; }
+$p as %Point = { 11 => .x, 13 => .y; }
 say $p                --- Prints P(11, 13)
 ```
 
@@ -32,7 +32,7 @@ record %Point
     }
 end
 
-Point $p = { .x = 0, .y = 0 }
+%Point $p = { .x = 0, .y = 0 }
 if($p) then
     say '$p is true';
 else
