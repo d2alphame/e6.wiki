@@ -11,4 +11,5 @@ sub &subroutine()
     $variable = 23;             --- This will cause an error. Code at subroutine level cannot write to module variable
 end
 ```
+The default visibility for module level variables is private. Which means it visible only within the module but not outside it.
 
