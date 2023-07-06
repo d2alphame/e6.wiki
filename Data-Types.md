@@ -41,4 +41,37 @@ until($system:OVERHEATING)
 end
 ```
 
+### 8 Bit Integers
+The 8-bit integers are byte, sbyte, int8, and uint8.
+- byte: Unsigned 8-bit integer
+- sbyte: Signed 8-bit integer
+- int8: Signed 8-bit integer
+- uint8: Unsigned 8-bit integer
 
+### 16 Bit Integers
+The 16-bit integers are word, sword, int16, uint16, ushort
+- word: Unsigned 16-bit integer
+- sword: Signed 16-bit integer
+- int16: Signed 16-bit integer
+- uint16: Unsigned 16-bit integer
+- short: Signed 16-bit integer
+- ushort: Unsigned 16-bit integer
+
+### 32 Bit Integers
+The 32-bit integers are dword, sdword, int32, uint32, int, uint, integer
+- dword: Unsigned 32-bit integer
+- sdword: Signed 32-bit integer
+- int32: Signed 32-bit integer
+- uint32: Unsigned 32-bit integer
+- int: Signed 32-bit integer
+- uint: Unsigned 32-bit integer
+- integer: Unsigned 32-bit integer
+
+### 64 Bit Integers
+The 64 bit integers are qword, sqword, int64, uint64, long, ulong
+- qword: Unsigned 64 bit integer
+- sqword: Signed 64 bit integer
+- int64: Signed 64 bit integer
+- uint64: Unsigned 64 bit integer
+- long: Signed 64 bit integer
+- ulong: Unsigned 64 bit integer
