@@ -38,7 +38,7 @@ example, we specify only the stop value.
         --- do this block 25 times
     end
 ```
-In this case, start is assumed to be 1, and stop is also assumed to be 1, hence executing the `for` loop 25 times.
+In this case, start is assumed to be 1, and step is also assumed to be 1, hence executing the `for` loop 25 times.
 
 ## Stopping Condition
 When does the `for` loop stop? When the step is a positive number then the loop stops when the counter is greater than the stop value. So also when step is a negative number, the loop stops when counter is less than the stop value. For example
