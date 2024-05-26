@@ -43,7 +43,7 @@ end
 
 ### Characters
 - char8: 8-bit characters e.g. UTF-8
-- char16: 16-bit characters e.g. UTF-16
+- char16: 16-bit characters e.g. UTF-16  
 Character literals are surrounded by backticks.
 ```
 $my-character as char8 = `A`;
