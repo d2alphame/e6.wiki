@@ -41,6 +41,15 @@ until($system:OVERHEATING)
 end
 ```
 
+### Characters
+- char8: 8-bit characters e.g. UTF-8
+- char16: 16-bit characters e.g. UTF-16
+Character literals are surrounded by backticks.
+```
+$my-character as char8 = `A`;
+char16 $another_character = `B`;
+```
+
 ### 8 Bit Integers
 The 8-bit integers are byte, sbyte, int8, and uint8.
 - byte: Unsigned 8-bit integer
