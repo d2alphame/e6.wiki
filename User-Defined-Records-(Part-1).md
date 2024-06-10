@@ -2,7 +2,7 @@
 User-defined records are like `structs` in C. They are basically composite data types. User-defined records are defined thus:
 ```
     --- An example of a user-defined record. It defines a record called 'Point'
-    record %Point
+    record %Point:
         $x as int;
         $y as int;
     end
@@ -23,7 +23,7 @@ The fields in the record can be accessed using the dot notation.
 ```
 The fields in a record can be initialized. When declared, the initialized fields will take on their initial values.
 ```
-    record %Point
+    record %Point:
         $x as int = 0;
         $y as int = 0;
     end
@@ -32,7 +32,7 @@ The fields in a record can be initialized. When declared, the initialized fields
     say $p.x;                --- This would output 0.
 
     --- Another example
-    record %Car
+    record %Car:
         4 => int $wheel-count;
         0 => int $number-of-doors;
     end
