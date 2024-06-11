@@ -38,7 +38,7 @@ respectively.
 
 When you have to use an `if` block (because you'll one day have to), that is available too.
 ```
-if($a >= $b)
+if($a >= $b):
     say "$a is greater than or equal to $b";
 end
 ```
