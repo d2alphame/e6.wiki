@@ -4,7 +4,7 @@ There are different kinds of 'sub-blocks' that are associated with loops.
 ## The `first` block
 The `first` block is executed strictly on the first iteration of the loop and on the first iteration only:
 ```
-while(COND)
+while(COND):
     ...
     ...
     first {
@@ -17,7 +17,7 @@ end
 ## The `once` block
 Just like the `first` block, `once` is also executed exactly once. However, `once` is executed at the first opportunity whereas `first` executes strictly on the first iteration. E.g:
 ```
-while(COND)
+while(COND):
     ...
     ...
     once {
@@ -31,41 +31,41 @@ end
 The `last` block executes when the condition for the loop finally changes and just before the loop exits. So for a while loop for example, when the condition finally becomes false, the `last` block is executed before exiting the loop. For an `until` (or `while not`) loop, `last` is executed when the condition finally becomes true.
 
 ```
-while(COND)
+while(COND):
     ...
     ...
 
-last
+last:
     --- COND has become false. Do this before exiting the while loop
 end
 ```
 For `until` that would be
 ```
-until(COND)
+until(COND):
     ...
     ...
-last
+last:
     --- COND has finally become true. Do this before exiting the until loop
 end
 ```
 The `last` blocks are never executed if the loop was never entered in the first place.
 ```
 int $x = 10;
-while($x < 5)
+while($x < 5):
     $x++;
-last
+last:
     say("We'll never get here because the loop never runs");
 end
 ```
 ## The `broke` block
 The `broke` block is executed when getting out of the loop because of a `break` statement. For example
 ```
-while(COND)
+while(COND):
     ...
     ...
     break;
     ...
-broke
+broke:
     --- 'break' comes here first
 end
 
@@ -73,7 +73,7 @@ end
 ```
 So a full loop with all the blocks looks like this:
 ```
-until(COND)
+until(COND):
     ...
     ...
     first {
@@ -86,10 +86,10 @@ until(COND)
     }
     ...
     ...
-broke
+broke:
     --- Runs when getting out of the loop because of a 'break' statement
     --- in the main loop
-last
+last:
     --- For 'until' this is executed when condition finally becomes true
 end
 ```
