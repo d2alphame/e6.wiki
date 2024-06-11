@@ -23,3 +23,13 @@ file("my_file", read):
 end
 ```
 Besides `get`, other operators for a read mode file block are `skip`, `fill`, `rem`, and `read` (past tense of read):
+```
+file("a_file", read):
+    skip dword 3;                 --- skip over the next 3 double words (a dword is 4 bytes)
+    skip 5;                       --- skip over the next 5 bytes
+    skip;                         --- skip over 1 byte. The same thing as skip byte 1
+    $my_buffer as buffer[64k];    --- A 65536 byte buffer
+    fill $my_buffer;              --- Fill up a buffer from the file
+    uint64 $what-is-left = rem    --- rem gives the number of bytes remaining to be read from the file
+    read => ulong $what-is-read   --- read gives the total number of bytes that have been read from the file
+end
