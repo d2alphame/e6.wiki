@@ -3,31 +3,31 @@ There are different kinds of loops. `while` loops execute as long as a condition
 
 The `until` loop is exactly the same as `while not`.
 ```
-while(COND)
+while(COND):
     --- do stuff here while COND is true
 end
 ```
 ```
-until(COND)
+until(COND):
     --- do stuff until COND becomes true
 end
 ```
 The `until` can also be rewritten as
 ```
-while not(COND)
+while not(COND):
     --- same as until
 end
 ```
 ```
-loop
+loop:
     --- This is an infinite loop
 end
 
-while(true)
+while(true):
     --- This is also an infinite loop
 end
 
-until(false)
+until(false):
     ---- And so is this
 end
 ```
@@ -41,12 +41,12 @@ Single-line loops and conditional can be used together. When this is done, the c
 ```
 --- Here's one way to find even numbers less than or equal to 20
 $x = 0;
-say("$x is an even number") . $x++ unless($x % 2) while($x <= 20);
-while($x <= 20) unless($x % 2) say("$x is an even number") . $x++;    --- Same as above.
+say("$x is an even number") and $x++ unless($x % 2) while($x <= 20);
+while($x <= 20) unless($x % 2) say("$x is an even number") and $x++;    --- Same as above.
 
 --- In block form, this is what is really happening
-while($x <= 20)
-    unless($x % 2)
+while($x <= 20):
+    unless($x % 2):
         say("$x is an even number");
         $x++;
     end
