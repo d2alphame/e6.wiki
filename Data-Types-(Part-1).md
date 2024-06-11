@@ -36,7 +36,8 @@ Flags are 16 bits by default. Use `flags8`, `flags16`, `flags32` and `flags64` f
 
 ### Characters
 - char8: 8-bit characters e.g. UTF-8
-- char16: 16-bit characters e.g. UTF-16  
+- char16: 16-bit characters e.g. UTF-16
+- char32: 32-bit characters e.g. UTF-32  
 Character literals are surrounded by backticks.
 ```
 $my-character as char8 = `A`;
