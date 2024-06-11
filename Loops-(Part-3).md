@@ -1,15 +1,15 @@
 # Loops (part 3)
 The `while`, the `until` and the `loop` loops all have `do` versions
 ```
-do
+do:
     --- do something
 loop while(COND);        --- Don't forget the semi-colon
 
-do
+do:
     --- do something
 loop until(COND);
 
-do
+do:
     --- do something
 loop;
 ```
@@ -19,7 +19,7 @@ This version of looping blocks does not use `last` and `broke`.
 ## The simple block
 The simple block is just a block of code.
 ```
-do
+do:
     ...
        --- 'break' and 'redo' both work in this block.
     ...
@@ -27,16 +27,16 @@ end
 ```
 So, one way to avoid the type of nested 'if' blocks below
 ```
-if($a)
+if($a):
     ...
     ...
-    if($b)
+    if($b):
         ...
         ...
-        if($c)
+        if($c):
             ...
             ...
-            if($d)
+            if($d):
                 ...
                 ...
             end
@@ -46,7 +46,7 @@ end
 ```
 Is to use the simple block this way:
 ```
-do
+do:
     unless($a) break;
     ...
     ...
