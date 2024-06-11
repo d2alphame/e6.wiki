@@ -30,8 +30,8 @@ file("a_file", read):
     skip;                         --- skip over 1 byte. The same thing as skip byte 1
     $my_buffer as buffer[64k];    --- A 65536 byte buffer
     fill $my_buffer;              --- Fill up a buffer from the file
-    uint64 $what-is-left = rem    --- rem gives the number of bytes remaining to be read from the file
-    read => ulong $what-is-read   --- read gives the total number of bytes that have been read from the file
+    uint64 $what-is-left = rem;   --- rem gives the number of bytes remaining to be read from the file
+    read => ulong $what-is-read;  --- read gives the total number of bytes that have been read from the file
 end
 ```
 
