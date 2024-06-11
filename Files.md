@@ -33,3 +33,15 @@ file("a_file", read):
     uint64 $what-is-left = rem    --- rem gives the number of bytes remaining to be read from the file
     read => ulong $what-is-read   --- read gives the total number of bytes that have been read from the file
 end
+```
+
+## Writing to files
+Files can be opened in write mode. If the file doesn't exist, it is created.
+```
+file("another_file.ext", write):    --- Open a file in write mode
+    byte $a;
+    $a = 15;
+    put $a;                         --- Write $a to a file
+    flush $my-buffer;               --- Write the bytes of the buffer to a file
+end
+```
