@@ -22,3 +22,4 @@ file("my_file", read):
     get char => $z;                 --- Reads the next byte as a character into $z
 end
 ```
+Besides `get`, other operators for a read mode file block are `skip`, `fill`, `rem`, and `read` (past tense of read):
