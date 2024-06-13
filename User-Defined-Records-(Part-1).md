@@ -19,7 +19,7 @@ The fields in the record can be accessed using the dot notation.
     int $y-coord = $p.y;
 
     --- Or to declare and assign
-    $p as Point = { .x = 10, .y = 15 };
+    $p as %Point = { .x = 10, .y = 15 };
 ```
 The fields in a record can be initialized. When declared, the initialized fields will take on their initial values.
 ```
