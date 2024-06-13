@@ -3,7 +3,7 @@ User-defined records may contain special blocks. These blocks are:
 
 1. String blocks: These are equivalent to `toString()` methods in Java. They are string representations of the record.
 ```
-record %Point 
+record %Point: 
     int $x = 0;
     int $y = 0;
 
@@ -19,7 +19,7 @@ say $p                --- Prints P(11, 13)
 
 2. False blocks: A false block defines what it means for the record type to be 'false'. It is analogous to how 0 (for numbers) and "" (empty string, for strings) evaluate to false in boolean context. We could add a 'false' block to our previous definition of the record 'Point':
 ```
-record %Point
+record %Point:
     int $x = 0;
     int $y = 0;
 
