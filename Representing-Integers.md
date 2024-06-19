@@ -5,10 +5,10 @@ int $x = 5;            --- This is in radix 10 or decimal. The one everyone is f
 int $y = b101;        --- This is in radix 2 or binary. The one computers are familiar with
 int $z = xb16a55;     --- This is in radix 16 or hexadecimal. The one geeks are familiar with
 ```
-It should be noted that uppercase characters are not allowed in base 16 numbers.
+It should be noted that lowercase characters are not allowed in base 16 numbers.
 ```
-$a as long = x600DB00B5    --- Wrong
-$b as long = x600db00b5    --- Correct
+$a as long = x600DB00B5    --- Correct
+$b as long = x600db00b5    --- Wrong
 ```
 
 ## The comma separator
