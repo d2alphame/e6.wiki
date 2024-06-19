@@ -13,12 +13,14 @@ $b as long = x600db00b5    --- Wrong
 
 ## The comma separator
 Integers (and the integer part of floating point numbers) can have comma separators.
-In decimal, they are separated in triplets, in binary, they're separated in quartets, and in hexadecimal, they're separated in doublets. For example
+In decimal, they are separated in triplets, in binary, they're separated in quartets, and in hexadecimal, they're separated in doublets. 
+For example
 ```
 int $x = 4,096;      --- In decimal
 int $y = b1,0000,0000,0000;    --- The same number but in binary
 int $z = x10,00;    --- The same number, but in hexadecimal
 ```
+It should be noted that the comma separator isn't necessary but it helps with readability.  
 
 The suffixes 'K', 'M', and 'B' can be used to multiply numbers by powers of 10. While 'k', 'm', and 'g'
 can be used to multiply numbers by powers of 1024.
