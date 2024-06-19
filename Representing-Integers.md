@@ -7,8 +7,8 @@ int $z = xb16a55;     --- This is in radix 16 or hexadecimal. The one geeks are 
 ```
 It should be noted that lowercase characters are not allowed in base 16 numbers.
 ```
-$a as long = x600DB00B5    --- Correct
-$b as long = x600db00b5    --- Wrong
+$a as long = x600DB00B5;    --- Correct
+$b as long = x600db00b5;    --- Wrong
 ```
 
 ## The comma separator
@@ -22,7 +22,9 @@ int $z = x10,00;    --- The same number, but in hexadecimal
 ```
 It should be noted that the comma separator isn't necessary but it helps with readability.  
 
-The suffixes 'K', 'M', and 'B' can be used to multiply numbers by powers of 10. While 'k', 'm', and 'g'
+## Power suffixes
+
+The suffixes 'K', 'M', 'B', 'T' can be used to multiply numbers by powers of 10. While 'k', 'm', 'g', and 't'
 can be used to multiply numbers by powers of 1024.
 ```
 int $a = 3K;   --- This is the same as int $a = 3000
