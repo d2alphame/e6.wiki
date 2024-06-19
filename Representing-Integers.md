@@ -1,15 +1,15 @@
-E6 has various ways of representing integers. The can be represented in 3 radices - 10, 16, and 2.
+E6 has various ways of representing integers. They can be represented in 3 radices - 10, 16, and 2.
 ```
 int $x = 5;            --- This is in radix 10 or decimal. The one everyone is familiar with
-int $y = #b101;        --- This is in radix 2 or binary. The one computers are familiar with
-int $z = #xb16a55;     --- This is in radix 16 or hexadecimal. The one geeks are familiar with
+int $y = b101;        --- This is in radix 2 or binary. The one computers are familiar with
+int $z = xb16a55;     --- This is in radix 16 or hexadecimal. The one geeks are familiar with
 ```
 Integers can have comma separators. In decimal, they're separated in triplets, in binary,
 they're separated in quartets, and in hexadecimal, they're separated in doublets. For example
 ```
 int $x = 4,096;      --- In decimal
-int $y = #b1,0000,0000,0000;    --- The same number but in binary
-int $z = #x10,00;    --- The same number, but in hexadecimal
+int $y = b1,0000,0000,0000;    --- The same number but in binary
+int $z = x10,00;    --- The same number, but in hexadecimal
 ```
 The suffixes 'K', 'M', and 'B' can be used to multiply numbers by powers of 10. While 'k', 'm', and 'g'
 can be used to multiply numbers by powers of 1024.
