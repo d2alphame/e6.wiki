@@ -24,9 +24,14 @@ It should be noted that the comma separator isn't necessary but it helps with re
 
 ## Power suffixes
 
-The suffixes 'K', 'M', 'B', 'T' can be used to multiply numbers by powers of 10. While 'k', 'm', 'g', and 't'
+The suffixes 'K', 'M', 'B', and 'T' can be used to multiply numbers by powers of 1000. While 'k', 'm', 'g', and 't'
 can be used to multiply numbers by powers of 1024.
 ```
 int $a = 3K;   --- This is the same as int $a = 3000
 int $y = 64k;  --- This is the same as int $y = 65536
+```
+Observe that 'K', is different from 'k', 'M', is different from 'm', and 'T' is different from 't'.
+```
+int $p = 8K     --- This is 8000
+int $q = 8k     --- This is 8192
 ```
