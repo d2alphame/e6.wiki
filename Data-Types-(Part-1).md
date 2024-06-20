@@ -17,7 +17,7 @@ set $system:OVERHEATING;
 clear $system:HEADLESS_SYSTEM;
 
 --- To complement a flag (i.e. set it if it's clear or clear it if it's set)
-toggle $system.RESULT_NEGATIVE;
+toggle $system:RESULT_NEGATIVE;
 
 --- Flags can also be used to check conditions in if, unless, while, and until loops
 if(test $system:OVERHEATING):
@@ -26,7 +26,7 @@ else:
    --- do something else if the system is not overheating. i.e. the flag is cleared
 end
 
-until($system:OVERHEATING):
+until(test $system:OVERHEATING):
     --- Do something until the system begins to overheat
 end
 ```
