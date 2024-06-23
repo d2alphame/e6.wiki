@@ -5,6 +5,6 @@ $one, $two, $three as boolean;    --- Correct
 $one,$two,$three as boolean;      --- Wrong
 
 --- Calling a subroutine
-&subroutine(int $first, bool $second, ulong $third);    --- Correct. Note the spaces after the commas
-&subroutine(int $first,bool $second,ulong $third);      --- Wrong. Missing whitespace after the commas
+&subroutine($first, $second, $third);    --- Correct. Note the spaces after the commas
+&subroutine($first,$second,$third);      --- Wrong. Missing whitespace after the commas
 ```
