@@ -16,3 +16,5 @@ Subroutines and variables can be declared as `private`, `public` or `global`.
 - **Private**: These are variables and subroutines that are accessible only within the module. This is the default.  
 - **Public**: These are variables and subroutines that are accessible within the module and the package.  
 - **Global**: These are variables that are accessible outside of the module and the package.
+
+It should be noted that all module level variables are constants and cannot be changed.
