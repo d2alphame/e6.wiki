@@ -21,3 +21,12 @@ if($y < 4):
     end
 end
 ```
+
+## List of errors
++ FILE_NON_EXISTENT            --- Attempt to open a file that doesn't exist
++ FILE_READ_PERMISSION         --- No permission to read from the file
++ FILE_WRITE_PERMISSION        --- No permission to write to the file
++ END_OF_FILE_READ             --- Attempt to read past the end of the file
++ END_OF_FILE_SKIP             --- Attempt to skip past the end of the file
++ DIVISION_BY_ZERO             --- Division by 0 error
++ ARRAY_INDEX_OUT_OF_BOUNDS    --- Attempt to access beyond the maximum index of an array
