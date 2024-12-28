@@ -20,6 +20,18 @@ Here's a list of errors associated with file operations
 + END_OF_FILE_SKIP: Attempt to skip past the end of the file
 + FILE_ERROR: Any errors related to file operations 
 
+To handle errors in a file block, add error blocks.
+```
+file("my file", read):
+    --- Do something after 
+error END_OF_FILE_READ:
+    --- Get here if we attempt to read past eof
+
+error FILE_NON_EXISTENT:
+    --- Get here if we attempt to read from a non existent file
+end
+```
+
 The following is what a full `file` block might look like.
 ```
 file("filename", read):
