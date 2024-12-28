@@ -11,6 +11,15 @@ end
 In the previous example, the buffer is filled with the first 80k bytes from the file.
 Those bytes will be the content of the buffer for the duration of the loop. The buffer is filled on the first iteration of the loop.
 
+## File errors
+Here's a list of errors associated with file operations
++ FILE_NON_EXISTENT: The file is non existent
++ FILE_READ_PERMISSION: No permission to read from the file
++ FILE_WRITE_PERMISSION: No permission to write to the file
++ END_OF_FILE_READ: Attempt to read past the end of the file
++ END_OF_FILE_SKIP: Attempt to skip past the end of the file
++ FILE_ERROR: Any errors related to file operations 
+
 The following is what a full `file` block might look like.
 ```
 file("filename", read):
@@ -25,7 +34,7 @@ file("filename", read):
 broke:
     --- You'll get here when exiting the block because of a `break`
 last:
-    --- You've read the last byte from the file, you next attempt to read will
+    --- You've read the last byte from the file, your next attempt to read will
     --- encounter an eof.
 end
 ```
