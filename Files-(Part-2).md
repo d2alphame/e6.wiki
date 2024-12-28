@@ -10,3 +10,22 @@ end
 ```
 In the previous example, the buffer is filled with the first 80k bytes from the file.
 Those bytes will be the content of the buffer for the duration of the loop. The buffer is filled on the first iteration of the loop.
+
+The following is what a full `file` block might look like.
+```
+file("filename", read):
+    --- Do some stuff
+    first { 
+        --- Do something on the first iteration
+    }
+
+    once {
+        --- This block will be done only once
+    }
+broke:
+    --- You'll get here when exiting the block because of a `break`
+last:
+    --- You've read the last byte from the file, you next attempt to read will
+    --- encounter an eof.
+end
+```
