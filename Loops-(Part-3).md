@@ -22,8 +22,11 @@ The simple block is just a block of code.
 do:
     ...
        --- 'break' and 'redo' both work in this block.
+       --- 'first' and 'once' can also be used here.
     ...
 end
+
+--- 'broke' and 'last' cannot be used with do blocks
 ```
 So, one way to avoid the type of nested 'if' blocks below
 ```
