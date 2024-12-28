@@ -1,4 +1,4 @@
-Since the `file` block is actually a loop, `first`, `once`, `break`, `next`, `redo`, `broke`, and `last` are available.
+Since the `file` block is actually a loop, `first`, `once`, `break`, `redo`, `broke`, and `last` are available.
 ```
 file("filename", read):
     first { 
