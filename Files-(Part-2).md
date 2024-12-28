@@ -5,7 +5,7 @@ file("filename", read):
         buffer[80k] $buffer ; fill $buffer;    --- This would be done only on the first iteration
     }
     $x as int8 = read int;
-    next if $x < 10 else $x++ ;
+    redo if $x < 10 else $x++ ;
 end
 ```
 In the previous example, the buffer is filled with the first 80k bytes from the file.
