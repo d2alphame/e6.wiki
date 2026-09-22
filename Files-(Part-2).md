@@ -4,7 +4,7 @@ file("filename", read):
     first { 
         buffer[80k] $buffer ; fill $buffer;    --- This would be done only on the first iteration
     }
-    $x as int8 = read int;
+    $x as int8 = get int;
     redo if $x < 10 else $x++ ;
 end
 ```
