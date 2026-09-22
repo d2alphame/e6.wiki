@@ -12,3 +12,14 @@ Associated with each buffer is a `read pointer` and a `write pointer` both of wh
 $some-variable = read $some-buffer;
 write $some_buffer, 34565467L;
 ```
+
+Another way to read/write buffers is to do it in a block setting the buffer as the context. In such a block, reads and writes don't need to specify the buffer. E.g.
+```
+handle $some-buffer:
+  $x = read;
+  write $y;
+  --- Etc
+end
+```
+
+Notice that in the block, `read` and `write` don't need to specify the buffer.
