@@ -30,3 +30,5 @@ end
 + END_OF_FILE_SKIP             --- Attempt to skip past the end of the file
 + DIVISION_BY_ZERO             --- Division by 0 error
 + ARRAY_INDEX_OUT_OF_BOUNDS    --- Attempt to access beyond the maximum index of an array
++ BUFFER_READ_OVERFLOW         --- Attempt to read past the end of the buffer
++ BUFFER_WRITE_OVERFLOW        --- Attempt to write pass the end of the buffer
